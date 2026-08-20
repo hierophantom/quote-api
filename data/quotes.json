@@ -1,0 +1,352 @@
+[
+  {
+    "quote": "Veni, vidi, vici (I came, I saw, I conquered)",
+    "author": "Julius Caesar",
+    "category": "Military / History",
+    "era": "Classical Antiquity (47 BCE)",
+    "lang": "en"
+  },
+  {
+    "quote": "To be, or not to be, that is the question.",
+    "author": "William Shakespeare",
+    "category": "Literature / Philosophy",
+    "era": "Elizabethan Era (c. 1600)",
+    "lang": "en"
+  },
+  {
+    "quote": "Cogito, ergo sum (I think, therefore I am)",
+    "author": "René Descartes",
+    "category": "Philosophy",
+    "era": "Early Modern Period (1637)",
+    "lang": "en"
+  },
+  {
+    "quote": "That's one small step for [a] man, one giant leap for mankind.",
+    "author": "Neil Armstrong",
+    "category": "Science / Space Exploration",
+    "era": "Modern Era (July 20, 1969)",
+    "lang": "en"
+  },
+  {
+    "quote": "I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character.",
+    "author": "Martin Luther King Jr.",
+    "category": "Civil Rights / Politics",
+    "era": "Modern Era (August 28, 1963)",
+    "lang": "en"
+  },
+  {
+    "quote": "Imagination is more important than knowledge. For knowledge is limited, whereas imagination embraces the entire world...",
+    "author": "Albert Einstein",
+    "category": "Science / Philosophy",
+    "era": "Modern Era (1931)",
+    "lang": "en"
+  },
+  {
+    "quote": "I have nothing to offer but blood, toil, tears, and sweat.",
+    "author": "Winston Churchill",
+    "category": "Politics / History",
+    "era": "Modern Era (May 13, 1940)",
+    "lang": "en"
+  },
+  {
+    "quote": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt",
+    "category": "Politics / Leadership",
+    "era": "Modern Era (March 4, 1933)",
+    "lang": "en"
+  },
+  {
+    "quote": "Ask not what your country can do for you — ask what you can do for your country.",
+    "author": "John F. Kennedy",
+    "category": "Politics / Leadership",
+    "era": "Modern Era (January 20, 1961)",
+    "lang": "en"
+  },
+  {
+    "quote": "You must be the change you wish to see in the world.",
+    "author": "Mahatma Gandhi",
+    "category": "Philosophy / Social Change",
+    "era": "Modern Era (c. 1913)",
+    "lang": "en"
+  },
+  {
+    "quote": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "category": "Philosophy",
+    "era": "Classical Antiquity (c. 399 BCE)",
+    "lang": "en"
+  },
+  {
+    "quote": "I think, therefore I am.",
+    "author": "René Descartes",
+    "category": "Philosophy",
+    "era": "Early Modern Period (1637)",
+    "lang": "en"
+  },
+  {
+    "quote": "A rose by any other name would smell as sweet.",
+    "author": "William Shakespeare",
+    "category": "Literature",
+    "era": "Elizabethan Era (c. 1595)",
+    "lang": "en"
+  },
+  {
+    "quote": "Give me liberty, or give me death!",
+    "author": "Patrick Henry",
+    "category": "Politics / History",
+    "era": "Revolutionary Era (March 23, 1775)",
+    "lang": "en"
+  },
+  {
+    "quote": "Our new Constitution is now established... if you can keep it. / In this world nothing can be said to be certain, except death and taxes.",
+    "author": "Benjamin Franklin",
+    "category": "Politics / Philosophy",
+    "era": "Enlightenment (1789)",
+    "lang": "en"
+  },
+  {
+    "quote": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "author": "Nelson Mandela",
+    "category": "Personal Growth / Leadership",
+    "era": "Modern Era (1994)",
+    "lang": "en"
+  },
+  {
+    "quote": "It is not the strongest of the species that survive, nor the most intelligent, but the one most responsive to change.",
+    "author": "Charles Darwin",
+    "category": "Science / Biology",
+    "era": "Victorian Era (1859)",
+    "lang": "en"
+  },
+  {
+    "quote": "That which does not kill us makes us stronger.",
+    "author": "Friedrich Nietzsche",
+    "category": "Philosophy",
+    "era": "Modern Era (1889)",
+    "lang": "en"
+  },
+  {
+    "quote": "Life is what happens when you're busy making other plans.",
+    "author": "John Lennon",
+    "category": "Literature / Music",
+    "era": "Modern Era (1980)",
+    "lang": "en"
+  },
+  {
+    "quote": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "category": "Inspiration",
+    "era": "Modern Era (1960)",
+    "lang": "en"
+  },
+  {
+    "quote": "To err is human; to forgive, divine.",
+    "author": "Alexander Pope",
+    "category": "Literature / Poetry",
+    "era": "Enlightenment (1711)",
+    "lang": "en"
+  },
+  {
+    "quote": "The only thing necessary for the triumph of evil is for good men to do nothing.",
+    "author": "Edmund Burke",
+    "category": "Philosophy / Politics",
+    "era": "Enlightenment (c. 1770)",
+    "lang": "en"
+  },
+  {
+    "quote": "A journey of a thousand miles begins with a single step.",
+    "author": "Lao Tzu",
+    "category": "Philosophy",
+    "era": "Ancient China (c. 6th century BCE)",
+    "lang": "en"
+  },
+  {
+    "quote": "There is nothing permanent except change.",
+    "author": "Heraclitus",
+    "category": "Philosophy",
+    "era": "Classical Antiquity (c. 500 BCE)",
+    "lang": "en"
+  },
+  {
+    "quote": "What we think, we become.",
+    "author": "Buddha",
+    "category": "Philosophy / Spirituality",
+    "era": "Ancient India (c. 5th century BCE)",
+    "lang": "en"
+  },
+  {
+    "quote": "Not all those who wander are lost.",
+    "author": "J.R.R. Tolkien",
+    "category": "Literature",
+    "era": "Modern Era (1954)",
+    "lang": "en"
+  },
+  {
+    "quote": "To live is the rarest thing in the world. Most people exist, that is all.",
+    "author": "Oscar Wilde",
+    "category": "Literature",
+    "era": "Victorian Era (1892)",
+    "lang": "en"
+  },
+  {
+    "quote": "I have not failed. I've just found 10,000 ways that won't work.",
+    "author": "Thomas Edison",
+    "category": "Science / Innovation",
+    "era": "Modern Era (c. 1910)",
+    "lang": "en"
+  },
+  {
+    "quote": "Stay hungry. Stay foolish.",
+    "author": "Steve Jobs",
+    "category": "Technology / Innovation",
+    "era": "Modern Era (June 12, 2005)",
+    "lang": "en"
+  },
+  {
+    "quote": "The two most important days in your life are the day you are born and the day you find out why.",
+    "author": "Mark Twain",
+    "category": "Literature / Philosophy",
+    "era": "Victorian Era (c. 1897)",
+    "lang": "en"
+  },
+  {
+    "quote": "Whether you think you can, or you think you can't — you're right.",
+    "author": "Henry Ford",
+    "category": "Business / Motivation",
+    "era": "Modern Era (c. 1928)",
+    "lang": "en"
+  },
+  {
+    "quote": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky",
+    "category": "Sports / Motivation",
+    "era": "Modern Era (1983)",
+    "lang": "en"
+  },
+  {
+    "quote": "It does not matter how slowly you go as long as you do not stop.",
+    "author": "Confucius",
+    "category": "Philosophy",
+    "era": "Ancient China (c. 500 BCE)",
+    "lang": "en"
+  },
+  {
+    "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Aristotle",
+    "category": "Philosophy",
+    "era": "Classical Antiquity (c. 330 BCE)",
+    "lang": "en"
+  },
+  {
+    "quote": "I've learned that people will forget what you said, people will forget what you did, but people will never forget how you made them feel.",
+    "author": "Maya Angelou",
+    "category": "Literature / Civil Rights",
+    "era": "Modern Era (1993)",
+    "lang": "en"
+  },
+  {
+    "quote": "Luck is what happens when preparation meets opportunity.",
+    "author": "Seneca the Younger",
+    "category": "Philosophy",
+    "era": "Classical Antiquity (c. 49 CE)",
+    "lang": "en"
+  },
+  {
+    "quote": "All warfare is based on deception.",
+    "author": "Sun Tzu",
+    "category": "Military Strategy",
+    "era": "Ancient China (c. 5th century BCE)",
+    "lang": "en"
+  },
+  {
+    "quote": "It is not the critic who counts... the credit belongs to the man who is actually in the arena.",
+    "author": "Theodore Roosevelt",
+    "category": "Politics / Leadership",
+    "era": "Modern Era (April 23, 1910)",
+    "lang": "en"
+  },
+  {
+    "quote": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less.",
+    "author": "Marie Curie",
+    "category": "Science",
+    "era": "Modern Era (c. 1900)",
+    "lang": "en"
+  },
+  {
+    "quote": "I dream my painting and I paint my dream.",
+    "author": "Vincent van Gogh",
+    "category": "Art",
+    "era": "Post-Impressionism (September 1888)",
+    "lang": "en"
+  },
+  {
+    "quote": "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+    "author": "Ralph Waldo Emerson",
+    "category": "Philosophy / Literature",
+    "era": "Transcendentalism (1841)",
+    "lang": "en"
+  },
+  {
+    "quote": "Big Brother is watching you.",
+    "author": "George Orwell",
+    "category": "Literature / Politics",
+    "era": "Modern Era (1949)",
+    "lang": "en"
+  },
+  {
+    "quote": "It was the best of times, it was the worst of times...",
+    "author": "Charles Dickens",
+    "category": "Literature",
+    "era": "Victorian Era (1859)",
+    "lang": "en"
+  },
+  {
+    "quote": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+    "author": "Jane Austen",
+    "category": "Literature",
+    "era": "Regency Era (1813)",
+    "lang": "en"
+  },
+  {
+    "quote": "And yet it moves. (Eppur si muove)",
+    "author": "Galileo Galilei",
+    "category": "Science",
+    "era": "Scientific Revolution (1633)",
+    "lang": "en"
+  },
+  {
+    "quote": "Never, never, never give up.",
+    "author": "Winston Churchill",
+    "category": "Politics / Motivation",
+    "era": "Modern Era (October 29, 1941)",
+    "lang": "en"
+  },
+  {
+    "quote": "Two things are infinite: the universe and human stupidity; and I'm not sure about the universe.",
+    "author": "Albert Einstein",
+    "category": "Science / Philosophy",
+    "era": "Modern Era (1920)",
+    "lang": "en"
+  },
+  {
+    "quote": "Injustice anywhere is a threat to justice everywhere.",
+    "author": "Martin Luther King Jr.",
+    "category": "Civil Rights",
+    "era": "Modern Era (1963)",
+    "lang": "en"
+  },
+  {
+    "quote": "Not all of us can do great things. But we can do small things with great love.",
+    "author": "Mother Teresa",
+    "category": "Humanitarian",
+    "era": "Modern Era (c. 1979)",
+    "lang": "en"
+  },
+  {
+    "quote": "Government of the people, by the people, for the people, shall not perish from the earth.",
+    "author": "Abraham Lincoln",
+    "category": "Politics / History",
+    "era": "American Civil War (November 19, 1863)",
+    "lang": "en"
+  }
+]
