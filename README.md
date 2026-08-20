@@ -50,7 +50,7 @@ curl "http://localhost:8787/v1/quotes/random?category=Philosophy&max_length=120"
 
 ### Generative quote filters
 
-All random filters plus `tone` and `era`. Requires a Gemini API key. Repeat requests with identical parameters are served from an in-memory cache (24h TTL) — Gemini is never called twice for the same input.
+All random filters plus `tone` and `era`. Requires a Gemini API key. Bring your own key per-request with header `x-gemini-key` or query param `gemini_key` (overrides the server's `GEMINI_API_KEY`). Repeat requests with identical parameters are served from an in-memory cache (24h TTL) — Gemini is never called twice for the same input.
 
 ```bash
 curl "http://localhost:8787/v1/quotes/generate?category=Life&tone=humorous&max_length=80" \
@@ -74,7 +74,7 @@ curl "http://localhost:8787/v1/quotes/generate?category=Life&tone=humorous&max_l
 |---|---|---|
 | `PORT` | `8787` | Listen port |
 | `API_KEY` | *(unset)* | When set, all `/v1` requests require `Authorization: Bearer <key>` |
-| `GEMINI_API_KEY` | *(unset)* | Required for generative quotes (aistudio.google.com) |
+| `GEMINI_API_KEY` | *(unset)* | Required for generative quotes (aistudio.google.com). Per-request override: `x-gemini-key` header or `gemini_key` query param |
 | `GEMINI_MODEL` | `gemini-2.0-flash` | Gemini model id |
 | `GENERATIVE_DAILY_LIMIT` | `50` | Daily generative cap per API key / IP |
 | `ALLOWED_ORIGINS` | `*` | CORS origins, comma-separated, or `*` |

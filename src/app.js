@@ -65,9 +65,14 @@ export function createApp(env) {
     const cached = cache.get(cacheKey);
     if (cached) return res.json({ ...cached, source: 'generated', cached: true });
 
+    const geminiKey = req.get('x-gemini-key') || req.query.gemini_key || env.geminiApiKey;
+    if (!geminiKey) {
+      return res.status(400).json({ error: 'No Gemini API key. Set GEMINI_API_KEY on the server or pass x-gemini-key header / gemini_key query param.' });
+    }
+
     try {
       const quote = await generateQuote({
-        apiKey: env.geminiApiKey,
+        apiKey: geminiKey,
         model: env.geminiModel,
         options,
       });

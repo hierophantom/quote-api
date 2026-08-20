@@ -128,7 +128,7 @@
     <div class="row">
       <button id="randomBtn">Random quote</button>
       <button id="generateBtn" class="secondary">Generate (Gemini)</button>
-      <input id="apiKey" type="password" placeholder="API key (if set on server)" style="flex:1; min-width: 180px;" />
+      <input id="apiKey" type="password" placeholder="Gemini API key (BYOK)" style="flex:1; min-width: 180px;" />
     </div>
 
     <p id="status"></p>
@@ -196,7 +196,7 @@
       setStatus('Loading…');
       const headers = {};
       const key = $('apiKey').value.trim();
-      if (withKey && key) headers['Authorization'] = `Bearer ${key}`;
+      if (withKey && key) headers['x-gemini-key'] = key;
       try {
         const res = await fetch(buildUrl(endpoint), { headers });
         const data = await res.json();
