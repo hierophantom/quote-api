@@ -75,7 +75,7 @@ curl "http://localhost:8787/v1/quotes/generate?category=Life&tone=humorous&max_l
 | `PORT` | `8787` | Listen port |
 | `API_KEY` | *(unset)* | When set, all `/v1` requests require `Authorization: Bearer <key>` |
 | `GEMINI_API_KEY` | *(unset)* | Required for generative quotes (aistudio.google.com). Per-request override: `x-gemini-key` header or `gemini_key` query param |
-| `GEMINI_MODEL` | `gemini-2.0-flash` | Gemini model id |
+| `GEMINI_MODEL` | `gemini-3.6-flash` | Gemini model id |
 | `GENERATIVE_DAILY_LIMIT` | `50` | Daily generative cap per API key / IP |
 | `ALLOWED_ORIGINS` | `*` | CORS origins, comma-separated, or `*` |
 
