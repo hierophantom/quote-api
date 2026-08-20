@@ -73,12 +73,24 @@
     .health { display: flex; gap: 1.5rem; margin-top: 1rem; color: var(--muted); font-size: 0.9rem; }
     .health strong { color: var(--text); }
     .hidden { display: none; }
+    #fileWarning {
+      background: #3b1d1d;
+      border: 1px solid var(--err);
+      color: var(--err);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
     .sec { margin-top: 1.5rem; }
     .sec h2 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.75rem; }
   </style>
 </head>
 <body>
   <main>
+    <div id="fileWarning" class="hidden"></div>
+
     <header>
       <h1><span>Quotes</span> API</h1>
       <p class="sub">Verified curated quotes + on-demand generative quotes (Gemini). Demo for the local dev server.</p>
@@ -136,6 +148,13 @@
   <script>
     const $ = (id) => document.getElementById(id);
     const base = '';
+
+    function warnIfFileProtocol() {
+      if (window.location.protocol !== 'file:') return;
+      const el = $('fileWarning');
+      el.classList.remove('hidden');
+      el.textContent = 'Opened from disk — fetch to the API is blocked. Start the server (npm run dev) and open http://localhost:8787/ instead.';
+    }
 
     function buildUrl(endpoint) {
       const p = new URLSearchParams();
@@ -218,6 +237,7 @@
 
     loadHealth();
     loadCategories();
+    warnIfFileProtocol();
   </script>
 </body>
 </html>
