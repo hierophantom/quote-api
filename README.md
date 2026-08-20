@@ -54,7 +54,7 @@ All random filters plus `tone` and `era`. Requires a Gemini API key. Bring your 
 
 ```bash
 curl "http://localhost:8787/v1/quotes/generate?category=Life&tone=humorous&max_length=80" \
-  -H "Authorization: Bearer YOUR_API_KEY"
+  -H "x-gemini-key: YOUR_GEMINI_API_KEY"
 ```
 
 ```json
